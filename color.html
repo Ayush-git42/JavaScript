@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        #myDiv {
+            width: 400px;
+            height: 400px;
+            background-color: lightgray;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="myDiv"></div><br>
+
+    <button onclick="document.getElementById('myDiv').style.backgroundColor = 'red'">Red</button>
+    <button onclick="document.getElementById('myDiv').style.backgroundColor = 'blue'">Blue</button>
+    <button onclick="document.getElementById('myDiv').style.backgroundColor = 'lightgray'">Default</button>
+
+</body>
+</html>
