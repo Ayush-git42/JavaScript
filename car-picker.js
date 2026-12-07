@@ -1,6 +1,6 @@
 // car-picker.js
 // Save as `car-picker.js` and link in HTML with `<script src="car-picker.js"></script>`.
-// Place `gtr.mp3`, `porsche.mp3`, `bmw.mp3`, `mustang.mp3`, `r8.mp3` in the same folder for real audio.
+// Place `gtr.mp3`, `porsche.mp3`, `bmw.mp3`, `mustang.mp3`, `r8.mp3` inside the `assets/` folder.
 
 (function () {
   let audioCtx;
@@ -42,10 +42,9 @@
     {
       id: "gtr",
       name: "Nissan GT-R",
-      audioFile: "gtr.mp3",
+      audioFile: "assets/gtr.mp3",
       fallbackHz: 70,
       draw(ctx) {
-        // Boxy muscular coupe + tall rear GT-R wing + signature round tail light
         // Rear Wing
         ctx.fillStyle = "#18181b";
         ctx.fillRect(26, 48, 8, 22);
@@ -57,10 +56,10 @@
         ctx.moveTo(20, 102);
         ctx.lineTo(22, 66);
         ctx.lineTo(95, 64);
-        ctx.lineTo(132, 32); // steep windshield
-        ctx.lineTo(205, 32); // flat roof
+        ctx.lineTo(132, 32);
+        ctx.lineTo(205, 32);
         ctx.lineTo(242, 64);
-        ctx.lineTo(312, 70); // long muscular hood
+        ctx.lineTo(312, 70);
         ctx.lineTo(318, 92);
         ctx.lineTo(314, 102);
         ctx.closePath();
@@ -100,22 +99,20 @@
     {
       id: "porsche",
       name: "Porsche 911",
-      audioFile: "porsche.mp3",
+      audioFile: "assets/porsche.mp3",
       fallbackHz: 95,
       draw(ctx) {
-        // Sloping teardrop fastback roofline + low nose + ducktail
         ctx.fillStyle = "#eab308";
         ctx.beginPath();
         ctx.moveTo(22, 102);
-        ctx.quadraticCurveTo(20, 74, 46, 66); // rounded rear fender
-        ctx.quadraticCurveTo(115, 24, 178, 30); // iconic 911 sloping roof
+        ctx.quadraticCurveTo(20, 74, 46, 66);
+        ctx.quadraticCurveTo(115, 24, 178, 30);
         ctx.lineTo(232, 62);
-        ctx.quadraticCurveTo(295, 65, 316, 86); // low sloped Porsche hood
+        ctx.quadraticCurveTo(295, 65, 316, 86);
         ctx.quadraticCurveTo(320, 98, 310, 102);
         ctx.closePath();
         ctx.fill();
 
-        // Teardrop Side Window
         ctx.fillStyle = "#1e293b";
         ctx.beginPath();
         ctx.moveTo(86, 62);
@@ -124,7 +121,6 @@
         ctx.closePath();
         ctx.fill();
 
-        // Rear light bar & Oval Porsche Headlight
         ctx.fillStyle = "#ef4444";
         ctx.fillRect(24, 76, 22, 4);
 
@@ -137,24 +133,22 @@
     {
       id: "bmw",
       name: "BMW M3",
-      audioFile: "bmw.mp3",
+      audioFile: "assets/bmw.mp3",
       fallbackHz: 82,
       draw(ctx) {
-        // 3-box sports sedan profile + Hofmeister kink window + M stripes
         ctx.fillStyle = "#2563eb";
         ctx.beginPath();
         ctx.moveTo(24, 102);
         ctx.lineTo(26, 66);
-        ctx.lineTo(76, 64); // trunk deck
-        ctx.lineTo(104, 32); // C-pillar
-        ctx.lineTo(196, 32); // sedan roof
+        ctx.lineTo(76, 64);
+        ctx.lineTo(104, 32);
+        ctx.lineTo(196, 32);
         ctx.lineTo(232, 64);
-        ctx.lineTo(312, 68); // long hood
+        ctx.lineTo(312, 68);
         ctx.lineTo(316, 102);
         ctx.closePath();
         ctx.fill();
 
-        // Sedan Windows with Hofmeister kink
         ctx.fillStyle = "#1e293b";
         ctx.beginPath();
         ctx.moveTo(86, 61);
@@ -172,13 +166,11 @@
         ctx.closePath();
         ctx.fill();
 
-        // M-Sport 3-color side stripe
         ["#38bdf8", "#1d4ed8", "#ef4444"].forEach((stripe, i) => {
           ctx.fillStyle = stripe;
           ctx.fillRect(118 + i * 5, 76, 4, 16);
         });
 
-        // Angel-eye headlight & L-shaped taillight
         ctx.fillStyle = "#fef08a";
         ctx.fillRect(298, 72, 16, 7);
         ctx.fillStyle = "#ef4444";
@@ -188,23 +180,21 @@
     {
       id: "mustang",
       name: "Mustang GT",
-      audioFile: "mustang.mp3",
+      audioFile: "assets/mustang.mp3",
       fallbackHz: 50,
       draw(ctx) {
-        // Long muscle-car hood + fastback rear + shark nose + tri-bar lights
         ctx.fillStyle = "#dc2626";
         ctx.beginPath();
         ctx.moveTo(22, 102);
         ctx.lineTo(26, 66);
-        ctx.lineTo(116, 32); // fastback slope
+        ctx.lineTo(116, 32);
         ctx.lineTo(186, 32);
         ctx.lineTo(218, 62);
-        ctx.lineTo(318, 66); // extra long muscle hood
-        ctx.lineTo(312, 102); // forward-angled shark nose
+        ctx.lineTo(318, 66);
+        ctx.lineTo(312, 102);
         ctx.closePath();
         ctx.fill();
 
-        // Black racing stripe along hood/roof & side scoop
         ctx.fillStyle = "#18181b";
         ctx.fillRect(225, 62, 88, 4);
         ctx.beginPath();
@@ -215,7 +205,6 @@
         ctx.closePath();
         ctx.fill();
 
-        // Fastback Window
         ctx.fillStyle = "#1e293b";
         ctx.beginPath();
         ctx.moveTo(78, 61);
@@ -225,7 +214,6 @@
         ctx.closePath();
         ctx.fill();
 
-        // Tri-bar Mustang taillights & aggressive headlight
         ctx.fillStyle = "#fca5a5";
         ctx.fillRect(25, 70, 3, 12);
         ctx.fillRect(30, 70, 3, 12);
@@ -238,24 +226,22 @@
     {
       id: "r8",
       name: "Audi R8",
-      audioFile: "r8.mp3",
+      audioFile: "assets/r8.mp3",
       fallbackHz: 110,
       draw(ctx) {
-        // Cab-forward mid-engine supercar + signature Carbon Sideblade
         ctx.fillStyle = "#f4f4f5";
         ctx.beginPath();
         ctx.moveTo(22, 102);
         ctx.lineTo(24, 66);
-        ctx.lineTo(92, 60); // mid-engine rear deck
-        ctx.lineTo(132, 30); // cab-forward roof
+        ctx.lineTo(92, 60);
+        ctx.lineTo(132, 30);
         ctx.lineTo(205, 30);
-        ctx.lineTo(252, 62); // short supercar nose
+        ctx.lineTo(252, 62);
         ctx.lineTo(316, 78);
         ctx.lineTo(316, 102);
         ctx.closePath();
         ctx.fill();
 
-        // Signature Audi R8 Carbon Sideblade behind door
         ctx.fillStyle = "#18181b";
         ctx.beginPath();
         ctx.moveTo(112, 60);
@@ -265,7 +251,6 @@
         ctx.closePath();
         ctx.fill();
 
-        // Supercar Canopy Window
         ctx.fillStyle = "#1e293b";
         ctx.beginPath();
         ctx.moveTo(114, 58);
@@ -275,7 +260,6 @@
         ctx.closePath();
         ctx.fill();
 
-        // Sleek LED headlights & rear grille
         ctx.fillStyle = "#38bdf8";
         ctx.fillRect(294, 78, 18, 5);
         ctx.fillStyle = "#ef4444";
@@ -359,24 +343,19 @@
     ctx.save();
     ctx.translate(60, 82 + idle);
 
-    // Draw selected brand's custom body silhouette
     selected.draw(ctx);
 
-    // Draw Wheels & Brake Calipers
     [76, 256].forEach((wx) => {
-      // Tire
       ctx.fillStyle = "#09090b";
       ctx.beginPath();
       ctx.arc(wx, 102, 23, 0, Math.PI * 2);
       ctx.fill();
 
-      // Alloy Rim
       ctx.fillStyle = "#d4d4d8";
       ctx.beginPath();
       ctx.arc(wx, 102, 13, 0, Math.PI * 2);
       ctx.fill();
 
-      // Spokes
       ctx.strokeStyle = "#3f3f46";
       ctx.lineWidth = 2;
       for (let i = 0; i < 5; i++) {
@@ -387,7 +366,6 @@
         ctx.stroke();
       }
 
-      // Center Cap
       ctx.fillStyle = "#18181b";
       ctx.beginPath();
       ctx.arc(wx, 102, 3.5, 0, Math.PI * 2);
