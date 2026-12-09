@@ -43,13 +43,24 @@
     padding: 10px 35px;
     border: 5px solid #000000;
    }
+
+   .div4{
+    background: #05386b; 
+    background: -webkit-linear-gradient(to right, #042448, #dbb51c);
+    background: linear-gradient(to right, #c6e84c, #761dca); 
+    color: white;
+    padding: 10px 35px;
+    border: 5px solid #000000;
+   }
   </style>
 </head>
 <body>
      <button class="div" type="button" onclick="alert('Hello JavaScript!!!')">Show Alert!!</button>
      <button class="div1" type="button" onclick="console.log('Hello JavaScript!!!')">Show Console Log!!</button>
      <button class="div2" type="button" onclick="document.write('<h1>Welcome to Java Script!!</h1>')">Show Document Write!!</button>
-     <button class="div3" type="button" onclick="document.getElementById('list').innerHTML = '<li>DSA</li><li>Web Dev</li><li>IKS</li><li>Prompt Engineering</li><li>Physics</li><li>Maths</li><li>Electrical</li>'">Show Subject List!!</button><br><br>
+     <button class="div3" type="button" onclick="document.getElementById('list').innerHTML = '<li>DSA</li><li>Web Dev</li><li>IKS</li><li>Prompt Engineering</li><li>Physics</li><li>Maths</li><li>Electrical</li>'">Show Subject List!!</button>
+     <button class="div4" type="button" onclick="document.getElementById('demo').textContent = 'This is a simple text content.'">Show Text Content!!</button>
      <ul id="list"></ul>
-</body>
+     <h3 id="demo"></h3>
+ </body>
 </html>
