@@ -3,9 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Java Script</title>
+    <style>
+        *{
+            background-color: #c0ede4;
+        }
+   .div {
+    background: #05386b; 
+    background: -webkit-linear-gradient(to right, #5cdb95, #05386b);
+    background: linear-gradient(to right, #5cdb95, #05386b); 
+    color: white;
+    padding: 10px 35px;
+    border: 5px solid #000000;
+    }
+
+   .div1{
+    background: #05386b; 
+    background: -webkit-linear-gradient(to right, #5cdb95, #d03a3a);
+    background: linear-gradient(to right, #f934d5, #05386b); 
+    color: white;
+    padding: 10px 35px;
+    border: 5px solid #000000;
+   }
+
+   .div2{
+    background: #05386b; 
+    background: -webkit-linear-gradient(to right, #41f5ef, #dbb51c);
+    background: linear-gradient(to right, #33cb3b, #05386b); 
+    color: white;
+    padding: 10px 35px;
+    border: 5px solid #000000;
+   }
+
+   .div3{
+    background: #05386b; 
+    background: -webkit-linear-gradient(to right, #41f5ef, #dbb51c);
+    background: linear-gradient(to right, #ecaf2a, #6d98c2); 
+    color: white;
+    padding: 10px 35px;
+    border: 5px solid #000000;
+   }
+  </style>
 </head>
 <body>
-    <script src="first.js"></script>
+     <button class="div" type="button" onclick="alert('Hello JavaScript!!!')">Show Alert!!</button>
+     <button class="div1" type="button" onclick="console.log('Hello JavaScript!!!')">Show Console Log!!</button>
+     <button class="div2" type="button" onclick="document.write('<h1>Welcome to Java Script!!</h1>')">Show Document Write!!</button>
+     <button class="div3" type="button" onclick="document.getElementById('list').innerHTML = '<li>DSA</li><li>Web Dev</li><li>IKS</li><li>Prompt Engineering</li><li>Physics</li><li>Maths</li><li>Electrical</li>'">Show Subject List!!</button><br><br>
+     <ul id="list"></ul>
 </body>
 </html>
