@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script Variables</title>
+</head>
+<body>
+    <h2>This is Java Script Variables.</h2>
+    <script>
+
+     let name = "Ayush";  // Variable declared using let
+     let age = 18;       // let can be reassigned but not redeclared in the same scope
+ //  let age = 20;  This will throw an error because age is already declared in the same scope
+     age = 19;  // Reassigning the value of age
+     console.log(name);  
+     console.log(age);
+
+     var city = "Delhi";  // Variable declared using var
+     var city = "Mumbai";  // Variable can be redeclared and reassigned using var
+     console.log(city);
+
+     const country = "India";  // Variable declared using const 
+     console.log(country);  // const cannot be redeclared or reassigned in the same scope
+
+     let bigNumber = 123765345985287459746n;  // BigInt variable
+     console.log(bigNumber);
+
+     let id = Symbol("id"); // Symbol variable
+     console.log(id);
+
+     let result = null; // null variable
+     console.log(result);
+
+     let isAvailable = true; // boolean variable
+     console.log(isAvailable);
+
+     let undefinedVariable; // undefined variable
+     console.log(undefinedVariable);
+
+     let student = {   // Object variable 
+        name: "Ayush",
+        age: "19",
+        city: "Ghazipur",
+        country: "India"
+     }
+     console.log(student.name);
+     console.log(student.age);
+     console.log(student.city);
+     console.log(student.country);
+
+     let fruits = ["Apple", "Banana", "Mango"]; // Array variable
+     console.log(fruits[0]);
+     console.log(fruits[1]);
+     console.log(fruits);
+
+     let a = 10;
+     let b = 5;
+     
+     // Arithmetic Operators
+     
+     console.log(a + b);
+     console.log(a - b);
+     console.log(a * b);
+     console.log(a / b);
+     console.log(a % b);
+
+     // Assignment Operators
+
+     console.log(a += b);
+     console.log(a -= b);
+
+     // Comparison Operators
+
+     console.log(a == b);
+     console.log(a != b);
+     console.log(a > b);
+     console.log(a < b);
+
+     let fare = 100;
+
+     // Logical Operators
+
+     console.log(fare > 50 && fare < 150);
+     console.log(fare > 100 && fare < 150);
+     console.log(fare > 50 || fare < 150);
+     console.log(!(fare > 50 && fare < 150));
+
+</script>
+</body>
+</html>
