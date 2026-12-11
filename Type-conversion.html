@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script Type Conversion</title>
+    <style>
+        body {
+            background: #4de29f; 
+            background: -webkit-linear-gradient(to right, #5cdb95, #05386b);
+            background: linear-gradient(to right, #5cdb95, #e0c634); 
+        }
+
+        h1 {
+            color: black;
+            padding: 20px;
+            font-size: 60px;
+        }
+    </style>
+</head>
+<body>
+    <h1>This is Java Script Type Conversion.</h1>
+    <script>
+
+        // String to Number Conversion
+
+        let a = "10";
+        let b = Number(a);
+        console.log(typeof a);
+        console.log(typeof b);
+        console.log(a);
+        console.log(b);
+
+        // Number to String Conversion
+
+        let c = 10;
+        let d = String(c);
+        console.log(typeof c);
+        console.log(typeof d);
+        console.log(c);
+        console.log(d);
+
+        // String to Boolean Conversion
+
+        let name = "Ayush";
+        let name2 = Boolean(name);
+        console.log(typeof name);
+        console.log(typeof name2);
+        console.log(name2);
+
+        // Number to Boolean Conversion
+
+        let num1 = 0;
+        let result = Boolean(num1);
+        console.log(typeof num1);
+        console.log(typeof result);
+        console.log(result);
+
+        // String to Number Conversion (Invalid)
+
+        let city = "Delhi";
+        let city2 = Number(city);
+        console.log(typeof city);
+        console.log(typeof city2);
+        console.log(city2);
+
+    </script>
+</body>
+</html>
