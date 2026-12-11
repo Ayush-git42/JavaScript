@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script User Input</title>
+    <style>
+        body {
+            background: #4de29f; 
+            background: -webkit-linear-gradient(to right, #5cdb95, #05386b);
+            background: linear-gradient(to right, #5cdb95, #e0c634); 
+        }
+
+        h1 {
+            color: black;
+            padding: 20px;
+            font-size: 60px;
+        }
+    </style>
+</head>
+<body>
+    <h1>This is Java Script User Input.</h1>
+    <script>
+        let name = prompt("Enter name:");
+
+        alert("Welcome " + name);
+
+        let num1 = Number(prompt("Enter first number:"));
+        let num2 = Number(prompt("Enter second number:"));
+
+        let sum = num1 + num2;
+        alert("Sum of two numbers is: " + sum);
+    </script>
+    
+</body>
+</html>
