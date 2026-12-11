@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script Conditional Statements</title>
+    <style>
+        body {
+            background: #bfe72e; 
+            background: -webkit-linear-gradient(to right, #5cdb95, #b325eb);
+            background: linear-gradient(to right, #47e266, #9734c1); 
+        }
+
+        h1 {
+            color: black;
+            padding: 20px;
+            font-size: 60px;
+        }
+    </style>
+</head>
+<body>
+    <h1>This is Java Script Conditional Statements.</h1>
+    <script>
+        
+        // If-Else Statement
+
+        let age = 19;
+
+        if (age>=18) {
+            console.log("You are eligible to vote.");
+        }
+        else {
+            console.log("You are not eligible to vote.");
+        }
+
+        // Else-If Statement
+
+        let marks = 85;
+
+        if (marks>=90) {
+            console.log("You got A grade.");
+        }
+        else if (marks>=80) {
+            console.log("You got B grade.");
+        }
+        else if (marks>=70) {
+            console.log("You got C grade.");
+        }
+        else if (marks>=60) {
+            console.log("You got D grade.");
+        }
+        else {
+            console.log("You got F grade.");
+        }
+
+        // Switch Statement
+
+        let day = 2;
+
+        switch (day) {
+            case 1:
+                console.log("Today is Monday.");
+                break;
+            case 2:
+                console.log("Today is Tuesday.");
+                break;
+            case 3:
+                console.log("Today is Wednesday.");
+                break;
+            case 4:
+                console.log("Today is Thursday.");
+                break;
+            case 5:
+                console.log("Today is Friday.");
+                break;
+            case 6:
+                console.log("Today is Saturday.");
+                break;
+            case 7:
+                console.log("Today is Sunday.");
+                break;
+            default:
+                console.log("Invalid day.");
+        }
+
+        
+    </script>
+
+</body>
+</html>
